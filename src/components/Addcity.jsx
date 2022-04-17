@@ -1,4 +1,3 @@
-import React from "react"
 import { useDispatch , useSelector } from "react-redux"
 import { change_city, change_country, change_population  } from "../Reducer/action"
 import {useState} from "react"
